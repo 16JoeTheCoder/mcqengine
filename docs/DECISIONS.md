@@ -236,3 +236,4 @@ One line each: what was decided and why. Grouped by area.
 - Handles come from the email local part on first use, with a numeric suffix on collision; owners can change them.
 - The admin dashboard is a drawer over the Library with tabs. Suspension deletes every session in the same batch and `caller()` ignores suspended accounts, so it is immediate. Per-account quota override (`users.quota_bytes`). Every admin change writes `audit_log` in the same batch; the owner's own edits do not. Client errors are counted per day (`error_daily`); messages stay in Workers logs.
 - The Worker test harness splits migrations on `END;` for triggers.
+* Build target Chrome 80+ with small runtime shims (src/lib/compat.ts), so old interactive-whiteboard browsers (BenQ EZWrite) can load the app; index.html shows a visible too-old message.
