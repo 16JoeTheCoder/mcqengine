@@ -2,7 +2,7 @@
 :root { --board-blank: #fff; }
 :root[data-theme="dark"] { --board-blank: var(--surface); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --board-blank: var(--surface); } }
-.board { height: 100dvh; width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; background: var(--surface); color: var(--ink); }
+.board { height: 100vh; height: 100dvh; width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; background: var(--surface); color: var(--ink); }
 .board-question-pane { min-width: 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .board-controls { padding: 16px 24px; border-bottom: 1px solid var(--line); display: grid; gap: 12px; background: var(--surface); }
 .board-controls .row, .board-nav { flex-wrap: wrap; gap: 8px; }

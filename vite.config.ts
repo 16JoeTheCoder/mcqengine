@@ -41,7 +41,7 @@ export default defineConfig({
     __BUILD_ID__: JSON.stringify(new Date().toISOString().slice(0, 10)),
   },
   esbuild: { jsx: 'automatic', jsxImportSource: 'preact' },
-  build: { target: 'es2022', sourcemap: false, assetsInlineLimit: 0, chunkSizeWarningLimit: 500 },
+  build: { target: ['chrome80', 'edge88', 'firefox78', 'safari14'], sourcemap: false, assetsInlineLimit: 0, chunkSizeWarningLimit: 500 },
   plugins: [serviceWorker()],
   preview: { headers: csp ? { 'Content-Security-Policy': csp } : {} },
   test: {

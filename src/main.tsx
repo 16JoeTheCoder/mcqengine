@@ -1,3 +1,4 @@
+import './lib/compat';
 import { render } from 'preact';
 import './styles/tokens.css';
 import './styles/app.css';
